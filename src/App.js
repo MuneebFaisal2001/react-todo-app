@@ -65,6 +65,7 @@ class App extends Component {
         <div className="row">
           <div className="col-10 mx-auto col-md-8 mt-4">
             <h3 className="text-capitalize text-center">todo input</h3>
+            <p className="text-center text-success">Hello from the App - Auto Deployed!</p> 
             <TodoInput
               item={this.state.item}
               handleChange={this.handleChange}
@@ -85,5 +86,3 @@ class App extends Component {
 }
 
 export default App;
-
-* Hello from the App.*
