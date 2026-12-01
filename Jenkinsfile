@@ -13,7 +13,7 @@ pipeline {
                 sshPublisher(
                     publishers: [
                         sshPublisherDesc(
-                            configName: 'ubuntu-vm', // Note: Apne Jenkins SSH Server ka exact naam likhein
+                            configName: 'Ubuntu-VM', // Note: Apne Jenkins SSH Server ka exact naam likhein
                             transfers: [
                                 sshTransfer(
                                     cleanRemote: false,
